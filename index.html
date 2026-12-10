@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#385d48" />
+    <title>Study Garden · 学习花园</title>
+    <link rel="icon" href="./assets/icon-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <img src="./assets/icon-192.png" alt="" />
+        <div>Study Garden<small>学习花园</small></div>
+      </div>
+      <nav id="nav"></nav>
+      <div class="sidefoot">Study Garden <span>2.0</span></div>
+    </aside>
+    <main>
+      <header>
+        <span id="crumb"></span><button id="cloud" data-page="设置"></button>
+      </header>
+      <article id="view"></article>
+    </main>
+    <dialog id="dialog">
+      <form id="form">
+        <h2 id="modalTitle"></h2>
+        <div id="fields"></div>
+        <footer>
+          <button type="button" id="cancel">取消</button
+          ><button class="primary">确认</button>
+        </footer>
+      </form>
+    </dialog>
+    <button id="toast" role="status" hidden></button>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

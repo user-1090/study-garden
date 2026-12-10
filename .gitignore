@@ -1,0 +1,5 @@
+node_modules/
+.env*
+study-garden-*.json
+test-results/
+*.log
